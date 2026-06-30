@@ -27,6 +27,137 @@ function App() {
       image:
         "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500",
     },
+    {
+      letter: "E",
+      word: "Elephant",
+      image:
+        "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500",
+    },
+    {
+      letter: "F",
+      word: "Fish",
+      image:
+        "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500",
+    },
+    {
+      letter: "G",
+      word: "Giraffe",
+      image:
+        "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500",
+    },
+    {
+      letter: "H",
+      word: "Horse",
+      image:
+        "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500",
+    },
+    {
+      letter: "I",
+      word: "Igloo",
+      image:
+        "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500",
+    },
+    {
+      letter: "J",
+      word: "Jaguar",
+      image:
+        "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500",
+    },
+    {
+      letter: "K",
+      word: "Kangaroo",
+      image:
+        "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500",
+    },
+    {
+      letter: "L",
+      word: "Lion",
+      image:
+        "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500",
+    },
+    {
+      letter: "M",
+      word: "Monkey",
+      image:
+        "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500",
+    },
+    {
+      letter: "N",
+      word: "Nest",
+      image:
+        "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500",
+    },
+    {
+      letter: "O",
+      word: "Owl",
+      image:
+        "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500",
+    },
+    {
+      letter: "P",
+      word: "Penguin",
+      image:
+        "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500",
+    },
+    {
+      letter: "Q",
+      word: "Queen",
+      image:
+        "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500",
+    },
+    {
+      letter: "R",
+      word: "Rabbit",
+      image:
+        "https://images.unsplash  .com/photo-1517849845537-4d257902454a?w=500",
+    },
+    {
+      letter: "S",
+      word: "Sun",
+      image:
+        "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500",
+    },
+    {
+      letter: "T",
+      word: "Tiger",
+      image:
+        "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500",
+    },
+    {
+      letter: "U",
+      word: "Umbrella",
+      image:
+        "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500",
+    },
+    {
+      letter: "V",
+      word: "Violin",
+      image:
+        "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500",
+    },
+    {
+      letter: "W",
+      word: "Whale",
+      image:      "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500", 
+    },
+    {
+      letter: "X",
+      word: "Xylophone",
+      image:
+        "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500",
+    },
+    {
+      letter: "Y",
+      word: "Yak",
+      image:
+        "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500",
+    },
+    {
+      letter: "Z",
+      word: "Zebra",
+      image:
+        "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500",
+    },
   ];
 
   // Store the current item index
